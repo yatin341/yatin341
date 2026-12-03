@@ -1,9 +1,4 @@
 
-<!-- =====================================================
-     YATIN JANGRA | PREMIUM ANIMATED AI/ML PROFILE
-     MIDNIGHT | NEON BLUE | CYAN | PURPLE
-     No personal photos or coding GIFs
-====================================================== -->
 
 <div align="center">
 
@@ -13,8 +8,8 @@
 
 <br/>
 
-<a href="[https://yatinportfoli.netlify.app/](https://huggingface.co/spaces/Yatinj/yatin-portfolio)">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-0B1220?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio"/>
+<a href="https://huggingface.co/spaces/Yatinj/yatin-portfolio">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-0B1220?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Portfolio"/>
 </a>
 <a href="https://github.com/yatin341">
 <img src="https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
@@ -171,8 +166,8 @@ My personal website showcasing my skills, projects and development journey.
 
 <div align="center">
 
-<a href="https://yatinportfoli.netlify.app/">
-<img src="https://img.shields.io/badge/OPEN%20MY%20PORTFOLIO-Visit%20Website-075985?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open portfolio"/>
+<a href="https://huggingface.co/spaces/Yatinj/yatin-portfolio">
+<img src="https://img.shields.io/badge/OPEN%20MY%20PORTFOLIO-Visit%20Website-075985?style=for-the-badge&logo=huggingface&logoColor=white" alt="Open portfolio"/>
 </a>
 
 </div>
@@ -250,8 +245,8 @@ My personal website showcasing my skills, projects and development journey.
 
 # LET'S CONNECT
 
-<a href="https://yatinportfoli.netlify.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-0B1220?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio"/>
+<a href="https://huggingface.co/spaces/Yatinj/yatin-portfolio">
+<img src="https://img.shields.io/badge/PORTFOLIO-0B1220?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Portfolio"/>
 </a>
 <a href="https://github.com/yatin341">
 <img src="https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
