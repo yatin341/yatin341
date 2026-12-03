@@ -13,7 +13,7 @@
 
 <br/>
 
-<a href="https://yatinportfoli.netlify.app/">
+<a href="[https://yatinportfoli.netlify.app/](https://huggingface.co/spaces/Yatinj/yatin-portfolio)">
 <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-0B1220?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio"/>
 </a>
 <a href="https://github.com/yatin341">
