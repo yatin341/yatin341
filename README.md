@@ -1,5 +1,4 @@
 
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,40:102A56,75:075985,100:050816&height=250&section=header&text=YATIN%20JANGRA&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=ENGINEERING%20INTELLIGENCE%20%7C%20BUILDING%20TOMORROW&descSize=14&descAlignY=60&descColor=67E8F9" alt="Animated Yatin Jangra header"/>
@@ -8,8 +7,8 @@
 
 <br/>
 
-<a href="https://huggingface.co/spaces/Yatinj/yatin-portfolio">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-0B1220?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Portfolio"/>
+<a href="https://portfolio-ten-gray-34.vercel.app/">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-0B1220?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio"/>
 </a>
 <a href="https://github.com/yatin341">
 <img src="https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
@@ -166,8 +165,8 @@ My personal website showcasing my skills, projects and development journey.
 
 <div align="center">
 
-<a href="https://huggingface.co/spaces/Yatinj/yatin-portfolio">
-<img src="https://img.shields.io/badge/OPEN%20MY%20PORTFOLIO-Visit%20Website-075985?style=for-the-badge&logo=huggingface&logoColor=white" alt="Open portfolio"/>
+<a href="https://portfolio-ten-gray-34.vercel.app/">
+<img src="https://img.shields.io/badge/OPEN%20MY%20PORTFOLIO-Visit%20Website-075985?style=for-the-badge&logo=vercel&logoColor=white" alt="Open portfolio"/>
 </a>
 
 </div>
@@ -245,8 +244,8 @@ My personal website showcasing my skills, projects and development journey.
 
 # LET'S CONNECT
 
-<a href="https://huggingface.co/spaces/Yatinj/yatin-portfolio">
-<img src="https://img.shields.io/badge/PORTFOLIO-0B1220?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Portfolio"/>
+<a href="https://portfolio-ten-gray-34.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-0B1220?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio"/>
 </a>
 <a href="https://github.com/yatin341">
 <img src="https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
