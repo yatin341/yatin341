@@ -137,7 +137,7 @@ A separate AI assistant project focused on bringing multiple generative AI capab
 - FastAPI-based backend.
 - Integration with Groq and other AI services.
 
-`PYTHON` `FASTAPI` `GROQ API` `GENERATIVE AI` `IMAGE AI` `MUSIC AI`
+`PYTHON` `FASTAPI` `GROQ API` `GENERATIVE AI` `IMAGE AI` 
 
 ---
 
@@ -161,7 +161,7 @@ A digital public services assistant designed to help users discover government s
 
 **My Developer Space**
 
-My personal website showcasing my skills, projects and development journey.
+My personal website showcasing my skills, projects.
 
 <div align="center">
 
