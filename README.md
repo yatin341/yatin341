@@ -87,8 +87,8 @@ Currently, I'm developing my skills in Python, Machine Learning, Generative AI, 
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/REST%20API-INTEGRATION-134E4A?style=for-the-badge" alt="REST API"/>
-<img src="https://img.shields.io/badge/GROQ%20API-AI%20INTEGRATION-581C87?style=for-the-badge" alt="Groq API"/>
+<img src="https://img.shields.io/badge/FAST%20API-INTEGRATION-134E4A?style=for-the-badge" alt="REST API"/>
+<img src="https://img.shields.io/badge/20API-AI%20INTEGRATION-581C87?style=for-the-badge" alt="Groq API"/>
 
 </div>
 
