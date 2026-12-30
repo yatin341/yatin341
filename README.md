@@ -100,62 +100,6 @@ Currently, I'm developing my skills in Python, Machine Learning, Generative AI, 
 
 </div>
 
----
-
-<div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=03+%2F+FEATURED+PROJECTS;Building+things+that+matter" alt="Projects heading"/>
-
-</div>
-
-### 🤖 01 — JARVIS AI
-
-**Personal Voice Assistant**
-
-An intelligent personal voice assistant designed to interact through voice commands and provide AI-powered responses.
-
-- Wake-word detection and voice activation.
-- Speech recognition and voice commands.
-- AI-powered conversations using Groq.
-- Natural text-to-speech responses using ElevenLabs.
-- Voice assistant interface and command handling.
-
-`PYTHON` `GROQ API` `ELEVENLABS` `SPEECH RECOGNITION` `VOICE AI`
-
----
-
-### 🧠 02 — NOVA AI
-
-**Multimodal AI Assistant**
-
-A separate AI assistant project focused on bringing multiple generative AI capabilities into one intelligent application.
-
-- AI-powered conversational assistant.
-- Image generation and editing integrations.
-- Video generation and editing integrations.
-- AI music generation experiments.
-- FastAPI-based backend.
-- Integration with Groq and other AI services.
-
-`PYTHON` `FASTAPI` `GROQ API` `GENERATIVE AI` `IMAGE AI` 
-
----
-
-### 🏛️ 03 — CIVICLOOP
-
-**AI-Powered Public Services Assistant**
-
-A digital public services assistant designed to help users discover government schemes and access useful public information.
-
-- AI-based service discovery.
-- Government service information.
-- Document validation.
-- Application assistance.
-- Public service information support.
-
-`PYTHON` `FLASK` `MYSQL` `REST API` `AI`
-
----
 
 ### 🌐 04 — PERSONAL PORTFOLIO
 
